@@ -37,7 +37,7 @@
 </p>
 
 <p>
-  <b>𝙼𝚄𝚂𝙸𝙲⸝⸝</b> enhypen⁷ ; illit ; boynextdoor ; TV Girl ; chase atlantic ; sabrina carpenter ; sombr ; cas ; fortuna 812 ; дт (!) ; нервы ; валентин стрыкало ; the neighbourhood ; ssshhhiiittt! ; монеточка ; Kali Uchis.
+  <b>𝙼𝚄𝚂𝙸𝙲⸝⸝</b> enhypen⁷ ; illit ; boynextdoor ; TV Girl ; chase atlantic ; sabrina carpenter ; sombr ; cas ; fortuna 812 ; дт (!) ; нервы ; валентин стрыкало ; the neighbourhood ; ssshhhiiittt! ; madk1d ; ADELA ; Yanix ; bushido zho ; GONE.Fludd.
 </p>
 
 <p>
